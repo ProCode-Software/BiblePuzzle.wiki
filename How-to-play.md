@@ -12,8 +12,7 @@ The toolbar contains statistics and game controls.
 Click <img src="https://user-images.githubusercontent.com/68168458/165401751-68a92d95-283a-4775-bd4d-a4500ccb6921.png" width="40"> to reset your progress. Nothing will be saved and you will get a new verse.
 
 ### Narrator
-<img src="https://user-images.githubusercontent.com/68168458/165401829-3c89b00e-4db4-4681-bc88-c865145046cc.png" width="40">
-Using text to speech, dictation will guide you through the test. It will tell you what character to type and notify you if you type the incorrect one.
+Due to issues, narrator has been removed. The diagram will be updated when there is a toolbar update.
 
 ### Toggle night mode (Dark Theme)
 Typing in the dark or you just prefer dark mode? All you have to do is to click 
