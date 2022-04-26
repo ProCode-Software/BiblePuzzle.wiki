@@ -5,6 +5,7 @@ BiblePuzzle is a game just like Typing.com, but with Bible verses. It is easy to
 Adding you name is optional, but personalizes your game. It uses local storage to save your name, even when you refresh your browser/page. It will ask for your name if there is no saved name. To change your name, type it in the toolbar where your name is shown.
 
 ## Toolbar
+![image](https://user-images.githubusercontent.com/68168458/165404895-a1602432-a295-4a70-b10c-a67a5da23eb9.png)
 The toolbar contains statistics and game controls.
 
 ### Restart game
