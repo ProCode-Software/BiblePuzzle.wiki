@@ -33,6 +33,18 @@ Backspacing is supported, but will not increase your score.
 
 ## Typing
 <img src="https://user-images.githubusercontent.com/68168458/165403245-0a085441-6cc7-410f-a428-90d55bc2a27d.png" width="800">
+
 ### Key colors
-* **Red:** Incorrect
-* **Red:** Incorrect
+- **Transparent:** Not typed yet
+- **Green:** Typed correctly
+- **Red:** Typed incorrectly
+- **Blue with dark blue underline:** Active key
+
+### Symbols
+<img src="https://user-images.githubusercontent.com/68168458/165405336-229e8cb2-62fc-4099-bbc2-a8a484c65037.png" width="30"> - Type the space key. Every verse ends with a space.
+
+### Parts
+- **First box:** This contains the verse (e.g. "For God so loved the world...") and automatically scrolls (Not supported in Safari)
+- **Second box:** This contains the reference (e.g. "John 3:16-17") and is right-aligned. After typing this part, you're done!
+
+
