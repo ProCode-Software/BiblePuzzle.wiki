@@ -62,5 +62,6 @@ This game will get updated with fixes and new features!
 
 ### Feedback
 To send feedback about this game, create a GitHub issue on the game's repo (<https://github.com/ProCode-Software/BiblePuzzle>). Please do not share your score through GitHub.
+Sorry for the problems with the game. This is the first release.
 
 Good luck!
