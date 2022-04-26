@@ -46,4 +46,21 @@ Backspacing is supported, but will not increase your score.
 - **First box:** This contains the verse (e.g. "For God so loved the world...") and automatically scrolls (Not supported in Safari)
 - **Second box:** This contains the reference (e.g. "John 3:16-17") and is right-aligned. After typing this part, you're done!
 
+> To challenge yourself, you can time yourself. A timer was originally going to be in the game, but it didn't happen due to complications.
 
+## I'm done, now what?
+![image](https://user-images.githubusercontent.com/68168458/165406729-cbb72a9e-bdce-42e1-847c-18a2034dbd03.png)
+
+When you're done, you'll see the page above. On the left, you'll see your score. The ring will show your score and will show as red if your score is below 50%. On the right, you'll see an overview on the verse you typed. If you want a larger image of the image with the verse, hover over it, and you will not see the caption (source). You can play again to compare your score.
+
+## Ready to play?
+Now, it's time to start playing the game.
+Play online at <https://ProCode-Software.github.io/BiblePuzzle>
+
+> **Important:** The game is not supported or limited when using Safari or a mobile device.
+This game will get updated with fixes and new features!
+
+### Feedback
+To send feedback about this game, create a GitHub issue on the game's repo (<https://github.com/ProCode-Software/BiblePuzzle>). Please do not share your score through GitHub.
+
+Good luck!
