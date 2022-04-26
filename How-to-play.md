@@ -26,5 +26,6 @@ to come back to this page anytime.
 
 ### Incorrect character counter
 <img src="https://user-images.githubusercontent.com/68168458/165402449-6d3e8a1d-152e-4788-ab28-ad4806febad8.png" height="40">
+
 Whenever you type a wrong character, this increases, which affects your score. If you get no characters wrong, you will get a 100%.
 Backspacing is supported, but will not increase your score.
