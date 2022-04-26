@@ -33,3 +33,6 @@ Backspacing is supported, but will not increase your score.
 
 ## Typing
 <img src="https://user-images.githubusercontent.com/68168458/165403245-0a085441-6cc7-410f-a428-90d55bc2a27d.png" width="800">
+### Key colors
+* **Red:** Incorrect
+* **Red:** Incorrect
