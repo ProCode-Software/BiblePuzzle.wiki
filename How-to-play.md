@@ -8,23 +8,23 @@ Adding you name is optional, but personalizes your game. It uses local storage t
 The toolbar contains statistics and game controls.
 
 ### Restart game
-Click ![image](https://user-images.githubusercontent.com/68168458/165401751-68a92d95-283a-4775-bd4d-a4500ccb6921.png) to reset your progress. Nothing will be saved and you will get a new verse.
+Click <img src="https://user-images.githubusercontent.com/68168458/165401751-68a92d95-283a-4775-bd4d-a4500ccb6921.png" width="40"> to reset your progress. Nothing will be saved and you will get a new verse.
 
 ### Dictation/narrator
-![image](https://user-images.githubusercontent.com/68168458/165401829-3c89b00e-4db4-4681-bc88-c865145046cc.png)
+<img src="https://user-images.githubusercontent.com/68168458/165401829-3c89b00e-4db4-4681-bc88-c865145046cc.png" width="40">
 Using text to speech, dictation will guide you through the test. It will tell you what character to type and notify you if you type the incorrect one.
 
 ### Toggle night mode (Dark Theme)
 Typing in the dark or you just prefer dark mode? All you have to do is to click 
-![image](https://user-images.githubusercontent.com/68168458/165401951-d14bd077-9e52-44e6-b8aa-dc8b09b3536f.png).
+<img src="https://user-images.githubusercontent.com/68168458/165401951-d14bd077-9e52-44e6-b8aa-dc8b09b3536f.png" width="40">.
 > Due to complications, your current theme won't be saved.
 
 ### Help
 Forgot how to play? Click 
-![image](https://user-images.githubusercontent.com/68168458/165402143-e39fa397-4517-4bd6-a68d-a62de808a9a5.png)
+<img src="https://user-images.githubusercontent.com/68168458/165402143-e39fa397-4517-4bd6-a68d-a62de808a9a5.png" width="40">
 to come back to this page anytime.
 
 ### Incorrect character counter
-![image](https://user-images.githubusercontent.com/68168458/165402449-6d3e8a1d-152e-4788-ab28-ad4806febad8.png)
+<img src="https://user-images.githubusercontent.com/68168458/165402449-6d3e8a1d-152e-4788-ab28-ad4806febad8.png" height="40">
 Whenever you type a wrong character, this increases, which affects your score. If you get no characters wrong, you will get a 100%.
-Backspacing is supported, but will not decrease the counter.
+Backspacing is supported, but will not increase your score.
